@@ -23,13 +23,7 @@ export function Stack() {
         {stack.map((group) => (
           <div key={group.label}>
             <dt className="font-medium text-ink">{group.label}</dt>
-            <dd className="mt-2">
-              <ul className="space-y-1 text-[15px] text-muted">
-                {group.items.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </dd>
+            <dd className="mt-2 text-[15px] leading-relaxed text-muted">{group.items.join(" · ")}</dd>
           </div>
         ))}
       </dl>

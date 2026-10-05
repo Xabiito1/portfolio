@@ -71,18 +71,9 @@ export const principles = [
 ] as const;
 
 export const stack = [
-  {
-    label: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "SCSS"],
-  },
-  {
-    label: "Backend",
-    items: ["Django", "Django REST Framework", "Python"],
-  },
-  {
-    label: "Tools & Data",
-    items: ["PostgreSQL", "MariaDB", "Redis", "Docker", "Celery", "Git", "GitHub", "Figma"],
-  },
+  { label: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "SCSS"] },
+  { label: "Design", items: ["Figma", "Adobe XD"] },
+  { label: "Backend / Tools", items: ["Django", "REST APIs", "Docker", "Git", "GitHub"] },
 ] as const;
 
 /** Most recent first. */
